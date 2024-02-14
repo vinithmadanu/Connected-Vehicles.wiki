@@ -1,4 +1,4 @@
-Welcome to the Connected Vehicles wiki!
+Welcome to the Azure Project Connected Vehicles wiki!
 * General Motors is one of the leading heavy vehicle manufacturing companies, To improve their service they are planning to roll out new features based on IOT.
 ![1](https://github.com/vinithmadanu/Connected-Vehicles/assets/41184194/d295f2db-ac5b-4ab8-a10f-aa84152861f3)
 * They are planning to roll out a new feature based on IoT.
